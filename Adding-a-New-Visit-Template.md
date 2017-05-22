@@ -16,6 +16,10 @@ Next, we need to create form for editing the basic encounter info: date, provide
 
 ### Load the New Forms on Startup
 
+To make sure that the New Forms are loaded (and reloaded) on startup, add the forms to the [HtmlFormSetup page in the Mirebalais module.](https://github.com/PIH/openmrs-module-mirebalais/blob/master/api/src/main/java/org/openmrs/module/mirebalais/setup/HtmlFormSetup.java)
+
+To do this you specify the path to the form, like `pihcore:htmlforms/patientRegistration.xml` where the content to the left of the colon in the module the form is found in, and the content to the right is the path to form relative to the "webapps/resources" directory in the omod directory of the module.
+
 ### Defining the New Sections
 
 Now that we've added the forms for the new sections, we can define the new sections in [EncounterTypeConfig](https://github.com/PIH/openmrs-module-pihcore/blob/master/omod/src/main/webapp/resources/scripts/visit/encounterTypeConfig.js).  Generally you can follow the pattern for an [existing section](https://github.com/PIH/openmrs-module-pihcore/blob/master/omod/src/main/webapp/resources/scripts/visit/encounterTypeConfig.js#L58). The parameters to specify are:
@@ -26,7 +30,7 @@ Now that we've added the forms for the new sections, we can define the new secti
 * icon: font awesome icon to use
 * shortTemplate: template to use when showing the section unexpanded;  
 * longTemplate: template to use when showing the section expanded; usually `"templates/sections/viewSectionWithHtmlFormLong.page"`
-* templateModelUrl: this defines the URL used to load the model to back the templates; the "viewSectionWithHtmlFormLong" template requires this to be set in order to load the Html Form Entry representation of a form; you can usually copy the editUrl for an existing section, remembering to replace the definitionUriResource parameter with the URI to your form (usually `pihcore:&definitionUiResource=pihcore:htmlforms/haiti/[form-file-name].xml`)
+* templateModelUrl: this defines the URL used to load the model to back the templates; the "viewSectionWithHtmlFormLong" template requires this to be set in order to load the Html Form Entry representation of a form; you can usually copy the editUrl for an existing section, remembering to replace the definitionUriResource parameter with the URI to your form (in the same form as defined in the Load the New Forms on Startup section)
 * editUrl: url for editing the form; you can copy the templateModelUrl for an existing section, remembering to replace the definitionUriResource parameter as described above; also note that you can chose the "editHtmlFormWithStandardUi" or "editHtmlFormWithSimpleUi" depending on whether you want to the standard or simple (one question per screen) interface
 
 
