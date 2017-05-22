@@ -6,8 +6,4 @@
 
 [Setting up a Dev Enviroment](https://github.com/PIH/openmrs-module-mirebalais)
 
-[Adding a new Visit Template]
-
-
-
-
+[Adding a New Visit Template](Adding-a-New-Visit-Template)
