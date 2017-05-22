@@ -34,6 +34,12 @@ Now that we've added the forms for the new sections, we can define the new secti
 * editUrl: url for editing the form; you can copy the templateModelUrl for an existing section, remembering to replace the definitionUriResource parameter as described above; also note that you can chose the "editHtmlFormWithStandardUi" or "editHtmlFormWithSimpleUi" depending on whether you want to the standard or simple (one question per screen) interface
 
 
-Bringing it All Together
+### Bringing it All Together
 
-Next we need to create the component that defines which sections should appear within the Visit Template, and what order they should appear in.  This can also be found within the EncounterTypeConfig
+Next we need to create the component that defines which sections should appear within the Visit Template, and what order they should appear in.  This can be done within encounterTypeConfig.js by adding a new element to the encouterTypeConfig object, mapped by uuid (which you should have set up as a constant when adding the EncounterType).  An example can be found [here](https://github.com/PIH/openmrs-module-pihcore/blob/master/omod/src/main/webapp/resources/scripts/visit/encounterTypeConfig.js#L254). The parameters to specify are:
+* defaultState: whether when opening a visit, whether this encounter should default be being expanded or unexpanded (usually unexpanded)
+* shortTemplate: template to use to render the header of the Visit Template (usually the default encounter short template)
+* longTemplate: the same as shortTemplate, as there is no overall expanded view, we just expand the individual sections
+* icon: font-awesome icon to use for this Visit Template
+* editUrl: URL used to edit the basic from (provider, date, location)... this usually is just the base standard edit url, defined earlier within encounterTypeConfig and called `hfeStandardEditUrl`.
+
