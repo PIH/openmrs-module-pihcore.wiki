@@ -42,4 +42,9 @@ Next we need to create the component that defines which sections should appear w
 * longTemplate: the same as shortTemplate, as there is no overall expanded view, we just expand the individual sections
 * icon: font-awesome icon to use for this Visit Template
 * editUrl: URL used to edit the basic from (provider, date, location)... this usually is just the base standard edit url, defined earlier within encounterTypeConfig and called `hfeStandardEditUrl`.
+* showOnVisitList: true/false whether this encounter type will be listed (if present) in the "clinical notes" section of the expanded visit list (reached via the "Change Visit" -> "Full Details" link)
+* sections: ordered list of all sections to appear within the template, referenced via the variables defined earlier in encounterTypeConfig
 
+### Enabling the Visit Template Within the App
+
+TODO!
