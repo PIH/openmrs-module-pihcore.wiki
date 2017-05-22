@@ -8,8 +8,17 @@ So when adding a Visit Template, the first thing to do is to [add a new Encounte
 
 ### Add Forms For New Sections
 
-We need to add and new forms that we wish to include as sections within the Visit Template.  These new forms need to go in the  [htmlforms  folder](https://github.com/PIH/openmrs-module-pihcore/tree/master/omod/src/main/webapp/resources/htmlforms) in the PIH Core module.  Generally, visit templates are specific to country, so you should put your new forms in the country-specific subdirectory.
+We need to add any new forms that we wish to include as sections within the Visit Template.  These new forms need to go in the  [htmlforms  folder](https://github.com/PIH/openmrs-module-pihcore/tree/master/omod/src/main/webapp/resources/htmlforms) in the PIH Core module.  Generally, visit templates are specific to country, so you should put your new forms in the country-specific subdirectory.
 
 Note that by convention, section forms are named **section-[form_name].xml**.  Look in the haiti subdirectory off the htmlforms directory for examples.
 
 Next, we need to create form for editing the basic encounter info: date, provider, and location, for this new Visit Template.  Generally you can just copy an existing basic form for an existing Visit Template (for and example [see this form](https://github.com/PIH/openmrs-module-pihcore/blob/master/omod/src/main/webapp/resources/htmlforms/haiti/primary-care-adult-followup.xml)), modifying the formUuid, formEncounterType, and formName attributes [in the htmlform tag](https://github.com/PIH/openmrs-module-pihcore/blob/master/omod/src/main/webapp/resources/htmlforms/haiti/primary-care-adult-followup.xml#L2) as well as the [header text](https://github.com/PIH/openmrs-module-pihcore/blob/master/omod/src/main/webapp/resources/htmlforms/haiti/primary-care-adult-followup.xml#L98).
+
+### Defining the new Sections
+
+Now that we've added the forms for the new sections, we can define the new sections in [EncounterTypeConfig](https://github.com/PIH/openmrs-module-pihcore/blob/master/omod/src/main/webapp/resources/scripts/visit/encounterTypeConfig.js).  Generally you can follow the pattern for an [existing section](https://github.com/PIH/openmrs-module-pihcore/blob/master/omod/src/main/webapp/resources/scripts/visit/encounterTypeConfig.js#L58).
+
+
+ring it All Together
+
+Next we need to create the component that defines which sections should appear 
