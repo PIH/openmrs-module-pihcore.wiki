@@ -30,7 +30,7 @@ Now that we've added the forms for the new sections, we can define the new secti
 * icon: font awesome icon to use
 * shortTemplate: template to use when showing the section unexpanded;  
 * longTemplate: template to use when showing the section expanded; usually `"templates/sections/viewSectionWithHtmlFormLong.page"`
-* templateModelUrl: this defines the URL used to load the model to back the templates; the "viewSectionWithHtmlFormLong" template requires this to be set in order to load the Html Form Entry representation of a form; you can usually copy the editUrl for an existing section, remembering to replace the definitionUriResource parameter with the URI to your form (in the same form as defined in the Load the New Forms on Startup section)
+* templateModelUrl: this defines the URL used to load the model to back the templates; the "viewSectionWithHtmlFormLong" template requires this to be set in order to load the Html Form Entry representation of a form; you can usually copy the editUrl for an existing section, remembering to replace the definitionUriResource parameter with the URI to your form (in the same format as defined in the Load the New Forms on Startup section)
 * editUrl: url for editing the form; you can copy the templateModelUrl for an existing section, remembering to replace the definitionUriResource parameter as described above; also note that you can chose the "editHtmlFormWithStandardUi" or "editHtmlFormWithSimpleUi" depending on whether you want to the standard or simple (one question per screen) interface
 
 
