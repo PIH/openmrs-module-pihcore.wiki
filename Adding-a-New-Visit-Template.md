@@ -34,6 +34,6 @@ Now that we've added the forms for the new sections, we can define the new secti
 * editUrl: url for editing the form; you can copy the templateModelUrl for an existing section, remembering to replace the definitionUriResource parameter as described above; also note that you can chose the "editHtmlFormWithStandardUi" or "editHtmlFormWithSimpleUi" depending on whether you want to the standard or simple (one question per screen) interface
 
 
-ring it All Together
+Bringing it All Together
 
-Next we need to create the component that defines which sections should appear 
+Next we need to create the component that defines which sections should appear within the Visit Template, and what order they should appear in.  This can also be found within the EncounterTypeConfig
