@@ -7,3 +7,5 @@
 3. Also, add the Encounter Type to the messages.properties in the Mirebalais module in the format shown [here](https://github.com/PIH/openmrs-module-mirebalais/blob/master/api/src/main/resources/messages.properties#L247).
 
 4. Translate via Transifex, and pull the new changes into the Mirebalais module (this can be done at a later date)
+
+Note: If this is an encounter type that should be shared with other Haiti implementations (i.e. iSante), instead of steps 1 and 2 above, you could add the encounter type to HaitiEncounterTypes and the HaitiEncounterTypeBundle in the Haiti Core module. 
