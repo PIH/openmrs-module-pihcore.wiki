@@ -8,7 +8,7 @@ So when adding a Visit Template, the first thing to do is to [add a new Encounte
 
 ### Add Forms For New Sections
 
-We need to add any new forms that we wish to include as sections within the Visit Template.  By convention, these new forms need to go in the  [htmlforms  folder](https://github.com/PIH/openmrs-module-pihcore/tree/master/omod/src/main/webapp/resources/htmlforms) in the PIH Core module.  Generally, visit templates are specific to country, so you should put your new forms in the country-specific subdirectory.
+We need to add any new forms that we wish to include as sections within the Visit Template.  By convention, these new forms go in the  [htmlforms  folder](https://github.com/PIH/openmrs-module-pihcore/tree/master/omod/src/main/webapp/resources/htmlforms) in the PIH Core module.  Generally, visit templates are specific to country, so you should put your new forms in the country-specific subdirectory.
 
 Note that by convention, section forms are named **section-[form_name].xml**.  Look in the haiti subdirectory off the htmlforms directory for examples.
 
