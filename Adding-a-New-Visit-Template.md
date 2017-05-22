@@ -14,7 +14,9 @@ Note that by convention, section forms are named **section-[form_name].xml**.  L
 
 Next, we need to create form for editing the basic encounter info: date, provider, and location, for this new Visit Template.  Generally you can just copy an existing basic form for an existing Visit Template (for and example [see this form](https://github.com/PIH/openmrs-module-pihcore/blob/master/omod/src/main/webapp/resources/htmlforms/haiti/primary-care-adult-followup.xml)), modifying the formUuid, formEncounterType, and formName attributes [in the htmlform tag](https://github.com/PIH/openmrs-module-pihcore/blob/master/omod/src/main/webapp/resources/htmlforms/haiti/primary-care-adult-followup.xml#L2) as well as the [header text](https://github.com/PIH/openmrs-module-pihcore/blob/master/omod/src/main/webapp/resources/htmlforms/haiti/primary-care-adult-followup.xml#L98).
 
-### Defining the new Sections
+### Load the New Forms on Startup
+
+### Defining the New Sections
 
 Now that we've added the forms for the new sections, we can define the new sections in [EncounterTypeConfig](https://github.com/PIH/openmrs-module-pihcore/blob/master/omod/src/main/webapp/resources/scripts/visit/encounterTypeConfig.js).  Generally you can follow the pattern for an [existing section](https://github.com/PIH/openmrs-module-pihcore/blob/master/omod/src/main/webapp/resources/scripts/visit/encounterTypeConfig.js#L58). The parameters to specify are:
 
@@ -25,7 +27,7 @@ Now that we've added the forms for the new sections, we can define the new secti
 * shortTemplate: template to use when showing the section unexpanded;  
 * longTemplate: template to use when showing the section expanded; usually `"templates/sections/viewSectionWithHtmlFormLong.page"`
 * templateModelUrl: this defines the URL used to load the model to back the templates; the "viewSectionWithHtmlFormLong" template requires this to be set in order to load the Html Form Entry representation of a form; you can usually copy the editUrl for an existing section, remembering to replace the definitionUriResource parameter with the URI to your form (usually `pihcore:&definitionUiResource=pihcore:htmlforms/haiti/[form-file-name].xml`)
-* editUrl: url for editing the form; you can copy the editUrl for an existing section, remembering to replace the definitionUriResource parameter as described above; also note that you can chose the "editHtmlFormWithStandardUi" or "editHtmlFormWithSimpleUi" depending on whether you want to the standard or simple (one question per screen) interface
+* editUrl: url for editing the form; you can copy the templateModelUrl for an existing section, remembering to replace the definitionUriResource parameter as described above; also note that you can chose the "editHtmlFormWithStandardUi" or "editHtmlFormWithSimpleUi" depending on whether you want to the standard or simple (one question per screen) interface
 
 
 ring it All Together
