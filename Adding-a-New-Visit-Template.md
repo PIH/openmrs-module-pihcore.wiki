@@ -24,7 +24,7 @@ Now that we've added the forms for the new sections, we can define the new secti
 * icon: font awesome icon to use
 * shortTemplate: template to use when showing the section unexpanded 
 * longTemplate: template to use when showing the section expanded
-* editUrl: url for editing the form; you can copy the editUrl for an existing section, remembering to replace the definitionUriResource parameter with the URI to your form (usually pihcore:&definitionUiResource=pihcore:htmlforms/haiti/**[form-file-name]**.xml); also note that you can chose the "editHtmlFormWithStandardUi" or "editHtmlFormWithSimpleUi" depending on whether you want to the standard or simple (one question per screen) interface
+* editUrl: url for editing the form; you can copy the editUrl for an existing section, remembering to replace the definitionUriResource parameter with the URI to your form (usually `pihcore:&definitionUiResource=pihcore:htmlforms/haiti/**[form-file-name]**.xm`l); also note that you can chose the "editHtmlFormWithStandardUi" or "editHtmlFormWithSimpleUi" depending on whether you want to the standard or simple (one question per screen) interface
 
 
 ring it All Together
