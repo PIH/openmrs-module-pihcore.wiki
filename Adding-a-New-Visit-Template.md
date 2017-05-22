@@ -16,7 +16,15 @@ Next, we need to create form for editing the basic encounter info: date, provide
 
 ### Defining the new Sections
 
-Now that we've added the forms for the new sections, we can define the new sections in [EncounterTypeConfig](https://github.com/PIH/openmrs-module-pihcore/blob/master/omod/src/main/webapp/resources/scripts/visit/encounterTypeConfig.js).  Generally you can follow the pattern for an [existing section](https://github.com/PIH/openmrs-module-pihcore/blob/master/omod/src/main/webapp/resources/scripts/visit/encounterTypeConfig.js#L58).
+Now that we've added the forms for the new sections, we can define the new sections in [EncounterTypeConfig](https://github.com/PIH/openmrs-module-pihcore/blob/master/omod/src/main/webapp/resources/scripts/visit/encounterTypeConfig.js).  Generally you can follow the pattern for an [existing section](https://github.com/PIH/openmrs-module-pihcore/blob/master/omod/src/main/webapp/resources/scripts/visit/encounterTypeConfig.js#L58). The parameters to specify are:
+
+* type: should be "encounter-section"
+* id: unique key
+* label: message code (or raw text) for the label
+* icon: font awesome icon to use
+* shortTemplate: template to use when showing the section unexpanded 
+* longTemplate: template to use when showing the section expanded
+* editUrl: url for editing the form; you can copy the editUrl for an existing section, remembering to replace the definitionUriResource parameter with the URI to your form (usually pihcore:&definitionUiResource=pihcore:htmlforms/haiti/**[form-file-name]**.xml); also note that you can chose the "editHtmlFormWithStandardUi" or "editHtmlFormWithSimpleUi" depending on whether you want to the standard or simple (one question per screen) interface
 
 
 ring it All Together
